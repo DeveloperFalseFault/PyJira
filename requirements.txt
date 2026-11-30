@@ -1,0 +1,6 @@
+requests>=2.31
+keyring>=24,<26
+tzdata>=2024.1
+Pillow>=10
+resvg-py>=0.2.6,<0.3; python_version < "3.10"
+resvg-py>=0.4,<1; python_version >= "3.10"
